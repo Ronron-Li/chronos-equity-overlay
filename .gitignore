@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+
+# data, packed panels, model weights (bring your own / pull from HF)
+data/
+pack/
+*.parquet
+*.zip
+*.safetensors
+*.pkl
+.ipynb_checkpoints/
